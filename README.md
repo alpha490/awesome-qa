@@ -100,6 +100,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [Automation Testing Tutorials](https://www.guru99.com/automation-testing.html) – Beginner to advanced tutorials.
 - [FicusRoot Practice Lab](https://ficusroot.us/lab/) – Free practice apps and pages for learning AI software testing, paired with Playwright / Claude Code / MCP video lessons.
 - [Software Testing Material](https://www.softwaretestingmaterial.com/) – Manual, automation, and performance testing guides.
+- [SDETdojo Free QA Tools](https://sdetdojo.in/tools.html) – Free, no-login collection of 17 browser-based QA and SDET practice tools (offline SQLite SQL sandbox, flaky bug hunt, JSON diff and assertion generator, local JWT decoder, cron builder, 14 public practice APIs, flashcards, and readiness quiz).
 - [GoodDeal](https://delta-qa.com/playground/) – Free demo store for practising end-to-end test automation, with ready-to-run Playwright, Selenium and Cypress examples.
 
 ## Communities & Conferences
